@@ -1,7 +1,7 @@
 import { Calendar } from "@/components/ui/calendar"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { MapPin, User, Clock } from "lucide-react"
+import { MapPin, Clock } from "lucide-react"
 
 const events = [
   {

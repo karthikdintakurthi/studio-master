@@ -84,7 +84,7 @@ export default function RecipesPage() {
     },
   })
 
-  function onSubmit(data: z.infer<typeof recipeFormSchema>) {
+  function onSubmit(_data: z.infer<typeof recipeFormSchema>) {
     toast({
       title: "Submission Received!",
       description: "Thanks for sharing your recipe. It will be reviewed by our team.",

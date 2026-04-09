@@ -65,7 +65,7 @@ export default function StoriesPage() {
     defaultValues: { name: "", location: "", story: "", previousDrink: "", newDrink: "" },
   })
 
-  function onSubmit(data: z.infer<typeof storyFormSchema>) {
+  function onSubmit(_data: z.infer<typeof storyFormSchema>) {
     toast({
       title: "Thank You!",
       description: "Your story has been submitted for review. Keep up the great work!",

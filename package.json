@@ -8,7 +8,7 @@
     "genkit:watch": "genkit start -- tsx --watch src/ai/dev.ts",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint .",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
@@ -44,7 +44,7 @@
     "embla-carousel-react": "^8.6.0",
     "framer-motion": "^11.5.1",
     "lucide-react": "^0.475.0",
-    "next": "15.3.3",
+    "next": "^16.2.3",
     "nodemailer": "^7.0.6",
     "openai": "^5.20.2",
     "patch-package": "^8.0.0",
@@ -60,11 +60,14 @@
     "zod": "^3.24.2"
   },
   "devDependencies": {
+    "@next/eslint-plugin-next": "^16.2.3",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
+    "eslint": "^9.26.0",
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
-    "typescript": "^5"
+    "typescript": "^5",
+    "typescript-eslint": "^8.58.1"
   }
 }
