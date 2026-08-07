@@ -1,7 +1,18 @@
 import { Calendar } from "@/components/ui/calendar"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { MapPin, Clock } from "lucide-react"
+import { MapPin, Clock, CheckCircle2 } from "lucide-react"
+
+const monthlyMeetingHighlights = [
+  "Fresh juice sales & free tasting",
+  "Guest nutritionists & health experts",
+  "Interactive healthy swap sessions",
+  "Sleep wellness education",
+  "Mental health discussions",
+  "SSL community service hours",
+  "Fundraising for program expansion",
+  "Fun activities & prizes",
+]
 
 const events = [
   {
@@ -39,6 +50,26 @@ export default function EventsPage() {
           <p className="mx-auto mt-4 max-w-[700px] text-lg text-foreground/80 md:text-xl">
             Join us for workshops, fairs, and talks. Connect with the SHIFT community and learn more about wellness.
           </p>
+        </div>
+      </section>
+
+      {/* S6: MONTHLY MEETINGS */}
+      <section className="bg-primary/5">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="mx-auto max-w-3xl">
+            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">Monthly Wellness Meetings</h2>
+            <p className="mt-3 text-foreground/70 md:text-lg">
+              Every month, SHIFT brings students together for an action-packed session covering all dimensions of wellness—not just beverages.
+            </p>
+            <ul className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+              {monthlyMeetingHighlights.map((item) => (
+                <li key={item} className="flex items-center gap-3">
+                  <CheckCircle2 className="h-5 w-5 shrink-0 text-primary" />
+                  <span className="text-foreground/80 text-sm">{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </section>
 

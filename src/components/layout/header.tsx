@@ -13,6 +13,7 @@ import React from "react"
 
 const navLinks = [
   { href: "/about", label: "About" },
+  { href: "/about#wellness-areas", label: "Wellness Areas" },
   { href: "/stories", label: "Stories" },
   { href: "/recipes", label: "Recipes" },
   { href: "/events", label: "Events" },
